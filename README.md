@@ -77,6 +77,7 @@
 
 <div align="center">
 
+
 | **🏠 House Vacancy Finder** | **💞 LinkUp Dating App** | **🎬 Movie Recommender** | **📊 Kenya Data Viz Hub** | **🤖 AI GitHub Analyzer** |
 |-----------------------------|--------------------------|--------------------------|---------------------------|---------------------------|
 | [![Open App](https://img.shields.io/badge/Open-App-brightgreen)](https://house-vacancy-finder.streamlit.app/) | [![Open App](https://img.shields.io/badge/Open-App-brightgreen)](https://linkup-dating-app.streamlit.app/) | [![Open App](https://img.shields.io/badge/Open-App-brightgreen)](https://creepy-movie-recommender.streamlit.app/) | [![Open App](https://img.shields.io/badge/Open-App-brightgreen)](https://kenya-data-visualization-app.streamlit.app/) | [![Open App](https://img.shields.io/badge/Open-App-brightgreen)](https://ai-app-project-analyzer.streamlit.app/) |
