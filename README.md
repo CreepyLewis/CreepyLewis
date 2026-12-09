@@ -191,13 +191,15 @@ Support my work and help me build more projects:
 
 ---
 
+
 # 📈 Activity Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CreepyLewis&theme=github-compact&hide_border=true&area=true" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=CreepyLewis&theme=github-compact&hide_border=true&area=true" width="100%" />
 
 </div>
+
 
 ---
 <p align="center">
