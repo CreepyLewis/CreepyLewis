@@ -202,8 +202,3 @@ Support my work and help me build more projects:
 
 
 ---
-<p align="center">
-  <a href="https://open.spotify.com/user/creepylewis">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rgt7qptsff3ktwr52mccl5fpby&cover_image=true&theme=novatorem&show_offline=true&background_color=0d1117&bar_color=1DB954&bar_color_cover=true" />
-  </a>
-</p>
